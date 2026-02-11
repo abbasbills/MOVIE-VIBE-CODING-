@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARK BLACK - Your Movie Collection</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <h1>DARK BLACK</h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search movies...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="filters">
+                <select id="genreFilter">
+                    <option value="">All Genres</option>
+                    <option value="Action">Action</option>
+                    <option value="Drama">Drama</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Thriller">Thriller</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Discover Your Next Favorite Film</h2>
+            <p>Explore thousands of movies across all genres</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="movies-grid" id="moviesGrid">
+            <!-- Movie cards will be inserted here -->
+        </div>
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+        </div>
+        <div class="no-results" id="noResults">
+            <i class="fas fa-film"></i>
+            <p>No movies found. Try adjusting your search.</p>
+        </div>
+    </main>
+
+    <!-- Movie Modal -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeBtn">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Movie poster">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modalTitle"></h2>
+                    <div class="modal-meta">
+                        <span class="rating" id="modalRating"></span>
+                        <span class="year" id="modalYear"></span>
+                        <span class="genre" id="modalGenre"></span>
+                    </div>
+                    <p class="description" id="modalDescription"></p>
+                    <div class="modal-info">
+                        <div class="info-item">
+                            <h4>Director</h4>
+                            <p id="modalDirector"></p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Cast</h4>
+                            <p id="modalCast"></p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Duration</h4>
+                            <p id="modalDuration"></p>
+                        </div>
+                    </div>
+                    <button class="btn-primary" id="watchBtn">
+                        <i class="fas fa-play"></i> Watch Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 DARK BLACK. Designed with <i class="fas fa-heart"></i> for movie lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
